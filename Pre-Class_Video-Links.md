@@ -121,7 +121,9 @@ https://github.com/user-attachments/assets/1160aa15-a1e5-49da-a28d-6545a9881176
 
 ### 📺 [You Tube](https://www.youtube.com/watch?v=9ytQq5foz7U)
 
+
 <br><br>
+
 
 [Class 14]() -    Target Leakage and  Reproductibility
 
@@ -130,10 +132,11 @@ https://github.com/user-attachments/assets/1160aa15-a1e5-49da-a28d-6545a9881176
 
 <br><br>
 
+[class 16 and  17:]() - Modular ML Pipeline: Feature Selection, Cross-Validation, and Model Documentation (README vs. Model Card)
 
+https://github.com/user-attachments/assets/dc70d3fc-9541-4dce-87e1-d49d96ae1f93
 
-
-
+### 📺 [You Tube]()
 
 
 
