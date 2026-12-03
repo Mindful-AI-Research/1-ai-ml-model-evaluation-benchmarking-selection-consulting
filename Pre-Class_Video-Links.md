@@ -136,7 +136,7 @@ https://github.com/user-attachments/assets/1160aa15-a1e5-49da-a28d-6545a9881176
 
 https://github.com/user-attachments/assets/dc70d3fc-9541-4dce-87e1-d49d96ae1f93
 
-### 📺 [You Tube]()
+### 📺 [You Tube](I'm sorry, but your message "quyalmsg" is not clear. It looks like it might be a misspelling or abbreviation. Could you please provide more context or the intended message? I'd be happy to help translate or understand it better if you can give me more details.)
 
 
 
