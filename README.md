@@ -99,6 +99,29 @@
 <br><br>
 <!-- ========= END BADGES ========= -->
 
+>  [!TIP]
+>  
+> ### 🦾🤖🪽 Related Project in this Series:
+> 
+>
+> 🔗 **[Project 1 ·Cross-validation, nested CV, grid/random search and AutoML](https://github.com/Mindful-AI-Research/2-ai-ml-model-validation-and-hyperparameter-optimization)**
+>
+> A research repository on ML model evaluation, benchmarking, hyperparameter tuning, and leakage-safe validation.
+> #
+>
+>
+> 🔗 [Project 2 · Transit Desert Mapper](https://github.com/Mindful-AI-Research/4-project-ai-ml-geospatial-transit-desert-mapper/edit/main/README.md)
+>
+>  A CRISP-DM project analyzing bus-access inequality in São Paulo using IBGE Census 2022 and SPTrans GTFS  and GeoSampa data, with the São Paulo Transit Desert Mapper and FabiWay app prototype.
+
+
+
+
+
+
+<br><br><br>
+
+
 ## [Overview]()
 
 This repository is the **master hub** for the 6th-semester course on model evaluation, model comparison, and methodological rigor in Data Science. It centralizes the full semester roadmap, weekly classes, references, extension-oriented project work, and links to future sub-repositories for labs, assignments, experiments, and project deliverables.
